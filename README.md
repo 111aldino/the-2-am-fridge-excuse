@@ -24,3 +24,5 @@ cat /output/entry.txt
 
 The script creates `/output` if it does not exist yet. No dependencies,
 no network, no secrets.
+
+- **Submission ID:** `01a2a23e-24a7-725f-a2a5-7d93fb11da8c`
